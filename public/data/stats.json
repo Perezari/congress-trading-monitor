@@ -1,48 +1,48 @@
 {
-  "totalTrades": 154264,
+  "totalTrades": 154306,
   "totalFilers": 500,
   "totalFilings": 56331,
-  "totalParsedFilings": 8383,
+  "totalParsedFilings": 8385,
   "lateFilings": 30576,
   "congressLate": {
-    "trades": 137850,
+    "trades": 137892,
     "late": 21687,
     "members": 415
   },
-  "estVolumeUsd": 11961776865,
-  "latestDisclosure": "2026-12-28",
+  "estVolumeUsd": 11964942386,
+  "latestDisclosure": "2026-12-30",
   "dateRange": {
     "from": "2012-02-27",
     "to": "2026-12-21"
   },
   "bySource": {
-    "house_clerk": 129473,
+    "house_clerk": 129474,
     "oge_executive": 16414,
-    "senate_efd": 8377
+    "senate_efd": 8418
   },
   "disclosureLag": {
     "medianDaysToFile": 30,
     "p90DaysToFile": 74,
     "maxDaysToFile": 3698,
-    "tradesWithLag": 154249,
+    "tradesWithLag": 154291,
     "lateCount": 30576,
     "buckets": [
       {
         "key": "0-15",
         "label": "0-15d",
-        "count": 27030,
+        "count": 27031,
         "late": false
       },
       {
         "key": "16-30",
         "label": "16-30d",
-        "count": 53469,
+        "count": 53497,
         "late": false
       },
       {
         "key": "31-45",
         "label": "31-45d",
-        "count": 43174,
+        "count": 43187,
         "late": false
       },
       {
@@ -66,21 +66,21 @@
     ]
   },
   "recent": {
-    "to": "2026-12-30",
+    "to": "2027-01-01",
     "days": 30,
-    "trades": 3806,
-    "members": 47,
-    "bought": 31661572,
-    "sold": 26300331,
-    "late": 2973,
-    "lateMembers": 4,
-    "medianDaysToFile": 418,
+    "trades": 3771,
+    "members": 45,
+    "bought": 30696577,
+    "sold": 25552309,
+    "late": 2968,
+    "lateMembers": 3,
+    "medianDaysToFile": 461,
     "topStock": {
       "ticker": "AMZN",
       "buyers": 4,
       "buys": 36,
-      "sells": 20,
-      "excess": 21.913610046697922
+      "sells": 19,
+      "excess": 22.00988658595735
     },
     "mostActive": {
       "id": "house_luciakayms_mcbath",
@@ -255,5 +255,5 @@
     },
     "senatePaper": 0
   },
-  "generatedAt": "2026-12-30T12:16:59.126Z"
+  "generatedAt": "2027-01-01T10:03:09.260Z"
 }
